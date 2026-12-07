@@ -16,7 +16,7 @@
 }
 
 /* ============================================================
-   SNEHA & JEFFIN — BETROTHAL & WEDDING INVITATION
+   ASHIQUE & SANIKA — BETROTHAL & WEDDING INVITATION
    Design tokens
    ============================================================ */
 :root{
@@ -1800,7 +1800,7 @@ main#invitation {
 
 /* ===== HERO FIXES ===== */
 
-/* 1. Names on one line: Sneha & Jeffin */
+/* 1. Names on one line: Ashique & Sanika */
 .hero__names {
   flex-direction: row !important;
   align-items: baseline !important;
