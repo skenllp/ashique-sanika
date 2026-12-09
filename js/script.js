@@ -71,8 +71,8 @@
   }
 
   /* ---------- Countdown timer ---------- */
-  // Betrothal date: 7 January 2027, 11:30 AM
-  var WEDDING_DATE = new Date("2027-01-07T11:30:00");
+  // Marriage date: 13 January 2027, 10:30 AM
+  var WEDDING_DATE = new Date("2027-01-13T10:30:00");
 
   var elDays = document.getElementById("cd-days");
   var elHours = document.getElementById("cd-hours");
